@@ -1,0 +1,14 @@
+C:\Users\Karolina\SmartPatterns\bin\Debug\net9.0\SmartPatterns.exe
+C:\Users\Karolina\SmartPatterns\bin\Debug\net9.0\SmartPatterns.deps.json
+C:\Users\Karolina\SmartPatterns\bin\Debug\net9.0\SmartPatterns.runtimeconfig.json
+C:\Users\Karolina\SmartPatterns\bin\Debug\net9.0\SmartPatterns.dll
+C:\Users\Karolina\SmartPatterns\bin\Debug\net9.0\SmartPatterns.pdb
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\SmartPatterns.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\SmartPatterns.AssemblyInfoInputs.cache
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\SmartPatterns.AssemblyInfo.cs
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\SmartPatterns.csproj.CoreCompileInputs.cache
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\SmartPatterns.dll
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\refint\SmartPatterns.dll
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\SmartPatterns.pdb
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\SmartPatterns.genruntimeconfig.cache
+C:\Users\Karolina\SmartPatterns\obj\Debug\net9.0\ref\SmartPatterns.dll
